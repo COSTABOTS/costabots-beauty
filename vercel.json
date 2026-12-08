@@ -1,8 +1,10 @@
 {
+  "headers": [
+    { "source": "/(alta-beta|auth/confirmacion)", "headers": [{"key":"Cache-Control","value":"no-store"},{"key":"X-Robots-Tag","value":"noindex, nofollow"}] }
+  ],
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    {"source":"/alta-beta","destination":"/beta-aura/index.html"},
+    {"source":"/auth/confirmacion","destination":"/beta-aura/index.html"},
+    {"source":"/(.*)","destination":"/index.html"}
   ]
 }

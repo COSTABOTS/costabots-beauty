@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/build-aura-beta-closed.mjs",
     "typecheck": "tsc -b --pretty false",
     "lint": "tsc -b --pretty false",
     "test:productization": "node --experimental-strip-types --test scripts/productization.test.ts",
@@ -16,9 +16,11 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.2",
+    "@types/qrcode": "^1.5.6",
     "@vitejs/plugin-react": "latest",
     "jspdf": "^4.2.1",
     "lucide-react": "latest",
+    "qrcode": "^1.5.4",
     "react": "latest",
     "react-dom": "latest",
     "typescript": "latest",

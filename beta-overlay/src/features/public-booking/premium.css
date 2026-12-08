@@ -1,0 +1,40 @@
+.public-booking.pb-premium,.public-booking:has(.pb-brand){background:#f3efe9;color:#292e2a;padding:14px 12px 26px;min-height:100vh}
+.public-booking:has(.pb-brand) .pb-shell{max-width:760px;background:#fffdf9;border:1px solid #e6ddd1;padding:clamp(12px,4vw,25px);box-shadow:0 12px 38px #191c1512;border-radius:20px}
+.pb-brand{height:clamp(192px,34vw,265px);position:relative;isolation:isolate;overflow:hidden;border-radius:14px;color:#fffdf7;margin-bottom:16px;background:#283d34}
+.pb-brand.pb-no-photo{height:155px}
+.pb-brand-art,.pb-brand-shade{position:absolute;inset:0;pointer-events:none}
+.pb-brand-art{z-index:-3;background-color:#4b6a58;background-repeat:no-repeat;background-image:linear-gradient(125deg,#2c4135,#54765d 58%,#8ca48a);background-size:cover;background-position:center}
+.premium-barber .pb-brand-art{background-color:#5a3e2e;background-image:linear-gradient(125deg,#362317,#8b5f38 70%,#ac8455)}
+.premium-nails .pb-brand-art{background-color:#8a5c78;background-image:linear-gradient(125deg,#513748,#996c85 69%,#a87f9d)}
+.pb-brand-shade{z-index:-1;background:linear-gradient(90deg,#121a18d6 0%,#1d211878 61%,#1d21181d 100%),linear-gradient(0deg,#17181373,transparent)}
+.pb-brand-inner{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:15px 14px}
+.pb-brand-state{align-self:flex-start;border-radius:18px;padding:4px 9px;border:1px solid #fff9;background:#172521b5;font-size:.74rem;line-height:1.45;font-weight:750;color:#fff}
+.pb-identity{display:flex;align-items:center;gap:12px}
+.pb-identity>div{min-width:0}.pb-identity small{display:block;color:#fffbf6;font-weight:750;text-transform:uppercase;letter-spacing:.105em;font-size:.67rem}
+.pb-identity strong{display:block;font:600 clamp(1.4rem,5vw,2.4rem)/1.07 Georgia,serif;color:#fffdf7}
+.pb-brand-mark{width:53px;height:53px;display:grid;place-items:center;position:relative;flex-shrink:0;border:1px solid #fff9;background:#223b30;color:#f6eece;border-radius:50%;font:600 1.8rem/1 Georgia,serif}
+.pb-brand-mark svg{position:absolute;right:3px;top:3px}.mark-barber{border-radius:8px;color:#ffe4ad;background:#372619}.mark-nails{border-radius:18px;color:#fceaff;background:#532e48}
+.pb-partner-logo{background:#fffaf0;border-radius:9px;min-width:52px;width:58px;height:58px;object-fit:contain;padding:4px}
+.pb-menu h1{font:500 clamp(2.15rem,7vw,3.8rem)/1.04 Georgia,serif;letter-spacing:-.04em;margin:8px 0}
+.pb-menu h2{margin-top:22px;margin-bottom:1px;scroll-margin-top:12px;font:600 clamp(1.25rem,5vw,1.9rem)/1.14 Georgia,serif}
+.pb-entry-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0 11px}.pb-entry-buttons>a,.pb-entry-buttons .pb-assistant-switch{display:inline-flex;align-items:center;justify-content:center;gap:5px;border-radius:8px;border:1px solid var(--pb-accent);padding:8px 13px;min-height:44px;background:var(--pb-accent);color:#fff;font-size:.9rem;font-weight:700;text-decoration:none;margin:0}
+.pb-entry-buttons .pb-assistant-switch{color:var(--pb-accent);background:#fffdf9}
+.pb-menu-grid{display:grid;gap:8px}
+.pb-menu-grid .pb-card{min-height:73px;display:grid;grid-template-columns:37px minmax(0,1fr) max-content;gap:2px 8px;align-items:center;padding:9px;border:1px solid #e4dccf;border-radius:11px;background:#fffcf6;box-shadow:none;text-align:left}
+.pb-menu-grid .pb-card:hover{border-color:var(--pb-accent)}
+.pb-service-icon{width:34px;height:34px;grid-row:span 2;display:grid;place-items:center;border-radius:8px;background:#ece8dd;color:var(--pb-accent);font-size:1.2rem}
+.pb-service-copy{grid-row:span 2}.pb-service-copy small{color:#51574f;line-height:1.3}.pb-menu-grid .pb-card b{grid-column:3;align-self:end;color:#24352b}.pb-menu-grid .pb-card em{grid-column:3;align-self:start;justify-self:end}
+.pb-brand-footer{text-align:center;border-top:1px solid #ece1d4;padding-top:10px;font-weight:750;color:#224135;margin-top:18px}.pb-brand-footer span{color:#5d645e;font-size:.75rem;font-weight:500}
+.pb-preview-select{background:#21392f;color:#faf7ed;min-height:42px;padding:6px 12px;display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;font:700 .82rem/1.3 system-ui}.pb-preview-select a{display:inline-flex;align-items:center;min-height:40px;padding:4px 8px;border:1px solid #93aa9c;border-radius:6px;color:#fffbf3;text-decoration:none}.pb-preview-select a[aria-current=page]{background:#e8e9db;color:#25382b}
+#premium-root{min-height:100vh;margin:0;background:#f3efe9}.pb-preview-select a:focus-visible,.pb-entry-buttons>a:focus-visible,.pb-brand button:focus-visible{outline:2px solid #9a6f42;outline-offset:3px}
+.pb-brand.premium-barber .pb-brand-art,.pb-brand.premium-salon .pb-brand-art,.pb-brand.premium-nails .pb-brand-art{background-image:url('./media/aura-premium-studios.webp');background-size:100% 300%}
+.pb-brand.premium-barber .pb-brand-art{background-position:center top}.pb-brand.premium-salon .pb-brand-art{background-position:center center}.pb-brand.premium-nails .pb-brand-art{background-position:center bottom}
+.pb-highlight-title{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}.pb-highlight-title h2{margin-bottom:5px}.pb-highlight-title small{color:#5a6259;font-size:.81rem}
+.pb-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:6px 0 8px;padding:3px 1px 9px}
+.pb-highlight{display:flex;flex-direction:column;justify-content:flex-start;min-width:0;padding:0!important;overflow:hidden;border:1px solid #e4dccf;border-radius:12px;background:#fffcf6;color:#242c26;text-align:left!important;}
+.pb-highlight:hover{border-color:var(--pb-accent)}.pb-highlight:focus-visible{outline:2px solid var(--pb-accent);outline-offset:1px}
+.pb-highlight-photo{display:block;width:100%;height:105px;background-size:300% 300%;background-repeat:no-repeat;background-image:linear-gradient(125deg,#d9bd94,#e5cead)}
+.pb-highlight-copy{display:grid;gap:4px;padding:8px 9px 10px;width:100%;}.pb-highlight-copy strong{font-size:.89rem}.pb-highlight-copy small{color:#555f56;font-size:.76rem;line-height:1.28}.pb-highlight-meta{color:#294435;font-size:.8rem;font-weight:780}
+@media(max-width:550px){.pb-highlights{grid-auto-flow:column;grid-auto-columns:67%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;}.pb-highlight{scroll-snap-align:start}.pb-highlight-photo{height:114px}.pb-preview-select a{min-height:44px}}
+.pb-highlight-photo{background-image:url('./media/aura-premium-cards.webp')}
+.gallery-barber{background-position-y:0%}.gallery-salon{background-position-y:50%}.gallery-nails{background-position-y:100%}
